@@ -1,0 +1,5 @@
+2026-11-28 18:26:16|Breathing Activity|5
+2026-11-28 18:26:42|Reflection Activity|5
+2026-11-28 18:27:03|Listing Activity|2
+2026-11-28 18:27:29|Listing Activity|5
+2026-11-28 18:28:13|Listing Activity|10
