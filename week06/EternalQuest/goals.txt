@@ -1,0 +1,2 @@
+Score|1000
+SimpleGoal|run a marathon|h|1000|True
